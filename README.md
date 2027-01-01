@@ -1,12 +1,18 @@
-# 航班存档 · APBU FlightSave
+# 胡闹航班存档 Mod · APBU FlightSave
 
-《ALL PASSENGERS BUCKLE UP Demo》的房主存档模组。最多 6 人一起玩，队友缺席或新人加入时也能续上同一支队伍的进度。游戏内有 6 个手动存档位置和 4 个滚动自动存档位置。
+**昨天 6 个人飞到第 9 天，今天换了一个人，还能接着玩吗？** 可以。房主在原电脑上读档，新队友跟着团队从第 9 天继续，个人统计从零开始。老队友下次回来，匹配成功后还能接上自己的记录。
 
-**只有开房的人需要安装。** 队友用原版接受 Steam 邀请即可。进度存在房主的电脑上，下次请用同一台电脑开房。
+《ALL PASSENGERS BUCKLE UP Demo》非官方联机存档模组。**只有房主需要安装**，队友用原版加入。主菜单和局内设置里就能操作，支持 6 个手动档和 4 个滚动自动档。
+
+Host-only co-op saves for changing crews. [English guide](README.en.md) · [中文说明](TJMultiplayerSave/使用说明.md) · [换人实测](#离线验证记录)
 
 [下载房主安装包 1.3.0](https://github.com/dkvkvk/APBU-FlightSave/releases/download/v1.3.0/APBU-FlightSave-1.3.0-Win64.zip) · [查看新手长图](https://github.com/dkvkvk/APBU-FlightSave/releases/download/v1.3.0/APBU-FlightSave-1.3.0-Guide.png) · [版本说明与校验值](https://github.com/dkvkvk/APBU-FlightSave/releases/tag/v1.3.0)
 
-适用 Windows 10 / 11 64 位，Steam 试玩版 `1.0.0-69052845`。安装包包含所需的 UE4SS 4.0.0 组件、中文说明书和三张分步图。其他游戏版本请先核对兼容性。
+适用 Windows 10 / 11 64 位，Steam Demo **Build 27809580**（游戏内 `1.0.0-69052845`）。界面为简体中文。安装包包含 UE4SS 4.0.0 必要组件。其他构建及正式版尚未验证，版本不符时安装器会停止。
+
+![游戏内的航班存档窗口，可以选择六个手动槽位，查看当天进度和上次机组](截图/存档面板.png)
+
+如果这份存档帮你们续上了一局，欢迎点右上角 **Star** 收藏。遇到问题可以[反馈](https://github.com/dkvkvk/APBU-FlightSave/issues/new)，请附游戏版本和操作步骤，记得遮住昵称和账号信息。
 
 ## 第一次用
 
@@ -15,8 +21,6 @@
 3. **继续**　在主菜单点「航班存档」，选好进度，点「预约读档」和「确认预约」。点右上角「返回」，自己创建航班或选「单人机长」。进航站楼后自动恢复。
 
 如果要分享给其他房主，发送上面的 ZIP 和 PNG 即可。GitHub 的源码压缩包用于开发。安装器没有代码签名，遇到系统拦截请停下核对文件来源，保留系统防护。
-
-![游戏内的航班存档窗口，可以选择六个手动槽位，查看当天进度和上次机组](截图/存档面板.png)
 
 ## 从哪里打开
 
