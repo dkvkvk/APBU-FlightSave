@@ -1,0 +1,44 @@
+# Only the source, documentation, offline examples and shipped menu module belong here.
+/Backup/
+/Manage-Mod.ps1
+/本机维护.md
+/发给朋友/
+/json-review.patch
+/Tests/test_ui.py
+
+# Local packaging, game test copies, saves and helper state
+/.qa-runtime/
+/.share-qa/
+/.release-qa/
+SaveMod/
+slots/
+Saved/
+slot_*.json*
+auto_*.json*
+bridge_*.json*
+*.sav
+*.bak
+*.log
+*.dmp
+*.pdb
+*.zip
+*.exe
+*.dll
+!/TJMultiplayerSave/Scripts/FlightMenu.dll
+
+# Machine-specific files
+__pycache__/
+*.py[cod]
+.venv/
+.vs/
+.vscode/
+.idea/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+Thumbs.db
+Desktop.ini
+.DS_Store

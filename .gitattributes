@@ -1,0 +1,7 @@
+# Keep the installed mod byte-identical on Windows. File hashes are used by the installer.
+* text=auto eol=lf
+TJMultiplayerSave/** -text
+# The shipped third-party notices use a mixture of LF and CRLF.
+TJMultiplayerSave/NOTICE.txt whitespace=cr-at-eol
+*.dll binary
+*.png binary

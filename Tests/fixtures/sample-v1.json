@@ -1,0 +1,516 @@
+{
+  "crewStats": {
+    "QA-Host": {
+      "Falls": 0,
+      "Fixed": 0,
+      "Served": 0
+    }
+  },
+  "gameState": {
+    "Contracts": [
+      {
+        "Biome": 1,
+        "Cells": {},
+        "Danger": 1,
+        "DistanceKm": 27.2,
+        "Hour": 0,
+        "PayMul": 2.394,
+        "RidgeAlt": 0,
+        "RidgeX": 0,
+        "Seed": 29482,
+        "Sky": 0,
+        "SkyFrom": 0,
+        "SkyTo": 100,
+        "Way": [
+          {
+            "X": 16700,
+            "Y": 0
+          }
+        ],
+        "bNight": 0,
+        "bTame": 1
+      },
+      {
+        "Biome": 6,
+        "Cells": [
+          {
+            "Power": 0.677685,
+            "R": 3624.14,
+            "Type": 3,
+            "X": 30349.6,
+            "Y": -1139.53
+          }
+        ],
+        "Danger": 2,
+        "DistanceKm": 49.28,
+        "Hour": 0,
+        "PayMul": 4.2376,
+        "RidgeAlt": 1800,
+        "RidgeX": 22374.4,
+        "Seed": 21134,
+        "Sky": 2,
+        "SkyFrom": 68,
+        "SkyTo": 100,
+        "Way": [
+          {
+            "X": 13798.4,
+            "Y": -1858.63
+          },
+          {
+            "X": 30349.6,
+            "Y": 3484.61
+          },
+          {
+            "X": 38780,
+            "Y": 0
+          }
+        ],
+        "bNight": 0,
+        "bTame": 0
+      },
+      {
+        "Biome": 0,
+        "Cells": [
+          {
+            "Power": 0.821623,
+            "R": 2488.14,
+            "Type": 2,
+            "X": 19018.6,
+            "Y": -596.487
+          },
+          {
+            "Power": 0.652352,
+            "R": 2780.24,
+            "Type": 1,
+            "X": 36088.8,
+            "Y": -200.011
+          },
+          {
+            "Power": 0.816653,
+            "R": 2502.03,
+            "Type": 1,
+            "X": 50788.6,
+            "Y": 586.647
+          }
+        ],
+        "Danger": 3,
+        "DistanceKm": 71.92,
+        "Hour": 1,
+        "PayMul": 5.4564,
+        "RidgeAlt": 2050,
+        "RidgeX": 42274.4,
+        "Seed": 3544,
+        "Sky": 0,
+        "SkyFrom": 0,
+        "SkyTo": 100,
+        "Way": [
+          {
+            "X": 19018.6,
+            "Y": 2891.65
+          },
+          {
+            "X": 36088.8,
+            "Y": 3580.23
+          },
+          {
+            "X": 43152,
+            "Y": 2697.5
+          },
+          {
+            "X": 50788.6,
+            "Y": -2915.39
+          },
+          {
+            "X": 61420,
+            "Y": 0
+          }
+        ],
+        "bNight": 1,
+        "bTame": 0
+      }
+    ],
+    "Cycle": 3,
+    "Day": 9,
+    "DaySky": 77777,
+    "FlightsLeft": 1,
+    "HereBiome": 5,
+    "HereSky": 2,
+    "Money": 6850,
+    "Quota": 5200,
+    "QuotaEarned": 2750,
+    "RescueLines": 2,
+    "Upgrades": 3
+  },
+  "items": [
+    {
+      "Charge": 0.35,
+      "ClosetSlot": 0,
+      "Kind": 1,
+      "Location": {
+        "X": -510,
+        "Y": -149,
+        "Z": 80
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 0
+      },
+      "Seed": 115,
+      "Tint": {
+        "A": 1,
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": 1,
+      "Kind": 1,
+      "Location": {
+        "X": -470,
+        "Y": -149,
+        "Z": 80
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 0
+      },
+      "Seed": 19,
+      "Tint": {
+        "A": 1,
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": 2,
+      "Kind": 2,
+      "Location": {
+        "X": -617,
+        "Y": -150,
+        "Z": 70.32
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 0
+      },
+      "Seed": 234,
+      "Tint": {
+        "A": 1,
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": 3,
+      "Kind": 3,
+      "Location": {
+        "X": -660,
+        "Y": -128,
+        "Z": 66
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 0
+      },
+      "Seed": 119,
+      "Tint": {
+        "A": 1,
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": 4,
+      "Kind": 53,
+      "Location": {
+        "X": -549,
+        "Y": -149,
+        "Z": 72.1
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 90
+      },
+      "Seed": 9,
+      "Tint": {
+        "A": 1,
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": 5,
+      "Kind": 4,
+      "Location": {
+        "X": -600,
+        "Y": -137,
+        "Z": 116.43
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 0
+      },
+      "Seed": 19,
+      "Tint": {
+        "A": 1,
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": 6,
+      "Kind": 45,
+      "Location": {
+        "X": -578,
+        "Y": -166,
+        "Z": 115.335
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 180
+      },
+      "Seed": 24,
+      "Tint": {
+        "A": 1,
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": 7,
+      "Kind": 11,
+      "Location": {
+        "X": -472,
+        "Y": -151,
+        "Z": 113.672
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 0
+      },
+      "Seed": 207,
+      "Tint": {
+        "A": 1,
+        "B": 0.366253,
+        "G": 0.366253,
+        "R": 0.00699541
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": 8,
+      "Kind": 46,
+      "Location": {
+        "X": -640,
+        "Y": -145,
+        "Z": 178.794
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 0
+      },
+      "Seed": 181,
+      "Tint": {
+        "A": 1,
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": 9,
+      "Kind": 11,
+      "Location": {
+        "X": -551,
+        "Y": -142,
+        "Z": 175.04
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 53,
+        "Yaw": 0
+      },
+      "Seed": 253,
+      "Tint": {
+        "A": 1,
+        "B": 0.366253,
+        "G": 0.366253,
+        "R": 0.00699541
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": 10,
+      "Kind": 11,
+      "Location": {
+        "X": -478,
+        "Y": -142,
+        "Z": 175.04
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 53,
+        "Yaw": 0
+      },
+      "Seed": 82,
+      "Tint": {
+        "A": 1,
+        "B": 0.366253,
+        "G": 0.366253,
+        "R": 0.00699541
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": -1,
+      "Kind": 35,
+      "Location": {
+        "X": 968,
+        "Y": -148,
+        "Z": 0.5
+      },
+      "Parked": 2,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 90
+      },
+      "Seed": 220,
+      "Tint": {
+        "A": 1,
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": -1,
+      "Kind": 50,
+      "Location": {
+        "X": 680,
+        "Y": -25,
+        "Z": 55
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 0
+      },
+      "Seed": 17,
+      "Tint": {
+        "A": 1,
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "bOpened": false,
+      "bSecured": false
+    },
+    {
+      "Charge": 1,
+      "ClosetSlot": -1,
+      "Kind": 51,
+      "Location": {
+        "X": 642,
+        "Y": 25,
+        "Z": 55
+      },
+      "Parked": 0,
+      "Rotation": {
+        "Pitch": 0,
+        "Roll": 0,
+        "Yaw": 0
+      },
+      "Seed": 58,
+      "Tint": {
+        "A": 1,
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "bOpened": false,
+      "bSecured": false
+    }
+  ],
+  "meta": {
+    "crewCount": 1,
+    "crewNames": ["QA-Host"],
+    "isAuto": false,
+    "isMultiplayer": false,
+    "label": "手动存档 1",
+    "note": "E2E联机测试",
+    "savedAt": "2027-01-01 00:44:33",
+    "slot": "slot_1",
+    "summary": "第9天(周期4) | $6850 | 配额$2750/$5200 | 剩1班 | 远程油箱+机身装甲+救生索x2 | 吹叶机+扫地机",
+    "timestamp": 1798735473
+  },
+  "modVersion": "1.0.0",
+  "plane": {
+    "Fuel": 0.85,
+    "Hull": 78.5,
+    "WindowBroken": 5,
+    "WindowPatched": 1
+  },
+  "version": 1
+}
